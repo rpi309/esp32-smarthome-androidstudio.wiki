@@ -5,7 +5,6 @@ What do you do when something you want doesn't exist? You make your own! <br>
 
 This repository is for the ESP32/ESP8266 lines of wifi-capable microcontrollers and utilizes the "simpleWifiSketch" and uses the HTTP-GET from android studio to send a request to the ESP, thus, triggering a relay,led,etc. <br>
 
-What this does
 Arduino Requirements <br>
 * ESP32/ESP8266/ESP-01s/ESP32-CAM <Br>
 * Arduino IDE [download here](https://www.arduino.cc/en/software) <br>
